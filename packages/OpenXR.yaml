@@ -2,13 +2,15 @@ Name: OpenXR
 DisplayName: OpenXR
 Description: >-
   Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): headset, controllers and hand
-  tracking, a laser pointer for world-space UI, walking / turning / teleporting, grabbing and
-  throwing, and a keyboard-and-mouse simulator. Needs the Vulkan renderer and the OpenXR loader.
+  tracking with per-finger curls, gestures and hand models, an XR Rig prefab, a laser pointer for
+  world-space UI, walking / turning / teleporting, grabbing and throwing, and a keyboard-and-mouse
+  simulator. Needs the Vulkan renderer and the OpenXR loader.
 Author: CatEngine
 Repository: https://github.com/Anythingsoup01/CatPackage-OpenXR
 Path: ""
-Keywords: [xr, vr, openxr, headset, hand-tracking, locomotion]
+Keywords: [xr, vr, openxr, headset, hand-tracking, gestures, locomotion]
 Versions:
+  - {Version: 0.4.0, Ref: v0.4.0}
   - {Version: 0.3.2, Ref: v0.3.2}
   - {Version: 0.3.1, Ref: v0.3.1}
   - {Version: 0.3.0, Ref: v0.3.0}
