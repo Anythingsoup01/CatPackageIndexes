@@ -9,6 +9,7 @@ Repository: https://github.com/Anythingsoup01/CatPackage-OpenXR
 Path: ""
 Keywords: [xr, vr, openxr, headset, hand-tracking, locomotion]
 Versions:
+  - {Version: 0.3.1, Ref: v0.3.1}
   - {Version: 0.3.0, Ref: v0.3.0}
   - {Version: 0.2.0, Ref: v0.2.0}
   - {Version: 0.1.0, Ref: v0.1.0}
