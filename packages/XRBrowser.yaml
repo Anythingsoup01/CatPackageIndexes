@@ -6,7 +6,8 @@ Description: >-
 Author: CatEngine
 Repository: https://github.com/Anythingsoup01/CatPackage-WebBrowser
 Path: Addons/XRBrowser
-AddonFor: OpenXR
+AddonFor: [OpenXR, WebBrowser]
 Keywords: [web, browser, xr, vr]
 Versions:
+  - {Version: 0.1.1, Ref: xrbrowser-v0.1.1}
   - {Version: 0.1.0, Ref: xrbrowser-v0.1.0}
