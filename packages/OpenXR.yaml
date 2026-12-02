@@ -1,12 +1,13 @@
 Name: OpenXR
 DisplayName: OpenXR
 Description: >-
-  Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): an XR Rig script that renders the
-  scene to the headset and tracks the head and controllers, and an XR API for poses, buttons,
-  triggers and haptics. Needs the Vulkan renderer and the OpenXR loader.
+  Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): headset, controllers and hand
+  tracking, a laser pointer for world-space UI, walking / turning / teleporting, grabbing and
+  throwing, and a keyboard-and-mouse simulator. Needs the Vulkan renderer and the OpenXR loader.
 Author: CatEngine
 Repository: https://github.com/Anythingsoup01/CatPackage-OpenXR
 Path: ""
-Keywords: [xr, vr, openxr, headset]
+Keywords: [xr, vr, openxr, headset, hand-tracking, locomotion]
 Versions:
+  - {Version: 0.2.0, Ref: v0.2.0}
   - {Version: 0.1.0, Ref: v0.1.0}
