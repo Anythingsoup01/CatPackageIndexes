@@ -3,11 +3,12 @@ DisplayName: Web Browser
 Description: >-
   Web pages as a UI element: Chromium (CEF) drawn at full resolution into a panel, with a
   toolbar, an address bar and an on-screen keyboard; mouse and keyboard on screen, touch and
-  lasers in XR (the XR Browser addon to OpenXR). Popups open windows of their own; sign-ins can
+  lasers in XR (the optional XR Browser addon). Popups open windows of their own; sign-ins can
   be kept between runs. Needs CEF installed.
 Author: CatEngine
 Repository: https://github.com/Anythingsoup01/CatPackage-WebBrowser
 Path: ""
 Keywords: [web, browser, chromium, cef, ui, keyboard]
 Versions:
+  - {Version: 0.2.1, Ref: v0.2.1}
   - {Version: 0.2.0, Ref: v0.2.0}

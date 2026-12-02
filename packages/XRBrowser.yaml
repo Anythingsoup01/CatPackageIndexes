@@ -4,10 +4,12 @@ Description: >-
   The Web Browser in a window of its own for XR: touch to click and drag, point from afar, a
   thumbstick to scroll, a keyboard when a page wants typing, a bar to move it by.
 Author: CatEngine
-Repository: https://github.com/Anythingsoup01/CatPackage-WebBrowser
-Path: Addons/XRBrowser
+Repository: https://github.com/Anythingsoup01/CatPackage-XRBrowser
+Path: ""
 AddonFor: [OpenXR, WebBrowser]
+Dependencies:
+  OpenXR: ">=0.8.0"
+  WebBrowser: ">=0.2.0"
 Keywords: [web, browser, xr, vr]
 Versions:
-  - {Version: 0.1.1, Ref: xrbrowser-v0.1.1}
-  - {Version: 0.1.0, Ref: xrbrowser-v0.1.0}
+  - {Version: 0.2.0, Ref: v0.2.0}
