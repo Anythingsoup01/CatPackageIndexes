@@ -1,0 +1,12 @@
+Name: OpenXR
+DisplayName: OpenXR
+Description: >-
+  Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): an XR Rig script that renders the
+  scene to the headset and tracks the head and controllers, and an XR API for poses, buttons,
+  triggers and haptics. Needs the Vulkan renderer and the OpenXR loader.
+Author: CatEngine
+Repository: https://github.com/Anythingsoup01/CatPackage-OpenXR
+Path: ""
+Keywords: [xr, vr, openxr, headset]
+Versions:
+  - {Version: 0.1.0, Ref: v0.1.0}
