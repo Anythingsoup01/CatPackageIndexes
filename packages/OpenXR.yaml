@@ -1,7 +1,8 @@
 Name: OpenXR
 DisplayName: OpenXR
 Description: >-
-  Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): headset, controllers and hand
+  Retired: XR is built into CatEngine from script API 18 (engines that have it don't offer or
+  install this package). For older engines: virtual reality through OpenXR (SteamVR, Monado, WiVRn...): headset, controllers and hand
   tracking with per-finger curls and pinches, 15 gestures and hand models, an XR Rig prefab, fingertip touch and a laser pointer for
   world-space UI (or touch only), walking / turning / teleporting, grabbing and throwing, and a keyboard-and-mouse
   simulator; a target device setting, and on Quest passthrough and spatial anchors; builds for Meta Quest (Android). Needs the Vulkan renderer and the OpenXR loader.
