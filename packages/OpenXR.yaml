@@ -4,12 +4,13 @@ Description: >-
   Virtual reality through OpenXR (SteamVR, Monado, WiVRn...): headset, controllers and hand
   tracking with per-finger curls and pinches, 15 gestures and hand models, an XR Rig prefab, fingertip touch and a laser pointer for
   world-space UI (or touch only), walking / turning / teleporting, grabbing and throwing, and a keyboard-and-mouse
-  simulator; a target device setting, and on Quest passthrough and spatial anchors. Needs the Vulkan renderer and the OpenXR loader.
+  simulator; a target device setting, and on Quest passthrough and spatial anchors; builds for Meta Quest (Android). Needs the Vulkan renderer and the OpenXR loader.
 Author: CatEngine
 Repository: https://github.com/Anythingsoup01/CatPackage-OpenXR
 Path: ""
 Keywords: [xr, vr, openxr, headset, hand-tracking, gestures, locomotion]
 Versions:
+  - {Version: 0.9.1, Ref: v0.9.1}
   - {Version: 0.9.0, Ref: v0.9.0}
   - {Version: 0.8.0, Ref: v0.8.0}
   - {Version: 0.7.0, Ref: v0.7.0}
